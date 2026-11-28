@@ -103,9 +103,10 @@ story = [
          [70 * mm, 18 * mm, 18 * mm, 68 * mm]),
     Spacer(1, 8),
     Paragraph(
-        "Two failures in the first run came from my own tests (they read the page before it had finished "
-        "loading). I fixed the tests and re-ran before logging anything, so every bug below is backed by a "
-        "repeatable failure with a screenshot, video or request/response.", P),
+        "Early runs exposed three problems in my own tests, not in the app: two tests read the page before it "
+        "had finished loading (one gave false failures, one gave a false pass). I fixed them and re-ran before "
+        "logging anything, so every bug below is backed by a repeatable failure with a screenshot, video or "
+        "request/response.", P),
     Paragraph("Note: problem_user and Restful-Booker contain deliberate defects for practice. What this sample shows is "
               "the test design, automation and reporting.", SM),
     PageBreak(),
@@ -188,7 +189,23 @@ for bid, title, sev, req, resp, note in api:
         Paragraph(f'{bid}: {title}  <font color="{SEV[sev]}" size="9">({sev})</font>', ParagraphStyle("h3", parent=H2, fontSize=11.5, leading=15)),
         Paragraph("Request", LBL), Preformatted(req, CODE), Spacer(1, 5),
         Paragraph("Actual response", LBL), Preformatted(resp, CODE), Spacer(1, 4),
-        Paragraph(note, P), Spacer(1, 6)]))
+        Paragraph(note, P)]))
+story.append(Paragraph("Release recommendation", H2))
+story.append(grid([[Paragraph(h, CB) for h in ("System", "Verdict", "Reason")],
+    [Paragraph("Sauce Demo (problem_user build)", C), Paragraph(f'<font color="{RED}"><b>Not ready</b></font>', C),
+     Paragraph("BUG-UI-01 (Critical) blocks every order; BUG-UI-04 and BUG-UI-05 make customers buy the wrong items or nothing", C)],
+    [Paragraph("Sauce Demo (standard_user build)", C), Paragraph(f'<font color="{GREEN}"><b>Ready</b></font>', C),
+     Paragraph("Regression suite 35/35 on desktop and mobile", C)],
+    [Paragraph("Restful-Booker API", C), Paragraph(f'<font color="{RED}"><b>Not ready</b></font>', C),
+     Paragraph("Core CRUD works, but invalid input causes a 500 or is stored as bad data (BUG-API-01 to 05)", C)]],
+    [52 * mm, 24 * mm, 98 * mm]))
+story.append(Paragraph("Limitations of this round", H2))
+for t in ["Automated runs used Chromium only (desktop and Pixel 5 emulation). Firefox, Safari and a real phone were not tested.",
+          "3 manual test cases (cross-browser, keyboard-only use, Reset App State) were designed but not executed.",
+          "Bugs could not be retested after a fix, because these public practice apps are not changed by testers.",
+          "Out of scope: performance/load, full accessibility audit, payment processing."]:
+    story.append(Paragraph("• " + t, ParagraphStyle("li", parent=P, fontSize=9.5, leading=12.5, spaceAfter=2)))
+story.append(Spacer(1, 4))
 story.append(Paragraph("All 12 bug reports, the HTML test reports, the test plan and the full test case sheet are in the "
                        "qa-portfolio repository.", SM))
 
