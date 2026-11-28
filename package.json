@@ -1,0 +1,21 @@
+{
+  "name": "qa-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA portfolio: manual test design, Playwright E2E (Sauce Demo) and Postman/Newman API tests (Restful-Booker)",
+  "scripts": {
+    "test:ui": "playwright test --project=standard_user --project=standard_user-mobile",
+    "test:defects": "playwright test --project=problem_user",
+    "test:ui:all": "playwright test",
+    "test:api": "newman run api/restful-booker.postman_collection.json -e api/restful-booker.postman_environment.json -r cli,htmlextra --reporter-htmlextra-export reports/api/index.html --reporter-htmlextra-title \"Restful-Booker API test report\"",
+    "test:all": "npm run test:api; npm run test:ui:all",
+    "report:ui": "playwright show-report reports/ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "newman": "^6.2.1",
+    "newman-reporter-htmlextra": "^1.23.1",
+    "typescript": "^7.0.2"
+  }
+}

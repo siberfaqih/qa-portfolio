@@ -1,0 +1,2106 @@
+{
+  "config": {
+    "argv": [
+      "/Users/apt-faqih/.nvm/versions/node/v24.19.0/bin/node",
+      "/Users/apt-faqih/labs/qa-portfolio/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/Users/apt-faqih/labs/qa-portfolio/playwright.config.ts",
+    "rootDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 5
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/apt-faqih/labs/qa-portfolio/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "user": "standard_user"
+        },
+        "id": "standard_user",
+        "name": "standard_user",
+        "testDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/apt-faqih/labs/qa-portfolio/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "user": "standard_user"
+        },
+        "id": "standard_user-mobile",
+        "name": "standard_user-mobile",
+        "testDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+        "testIgnore": [
+          "/login\\.spec\\.ts/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/apt-faqih/labs/qa-portfolio/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "user": "problem_user"
+        },
+        "id": "problem_user",
+        "name": "problem_user",
+        "testDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+        "testIgnore": [
+          "/login\\.spec\\.ts/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/apt-faqih/labs/qa-portfolio/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "user": "standard_user"
+        },
+        "name": "standard_user",
+        "testDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+        "snapshotDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://www.saucedemo.com",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "testIdAttribute": "data-test",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "standard_user"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/apt-faqih/labs/qa-portfolio/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "user": "standard_user"
+        },
+        "name": "standard_user-mobile",
+        "testDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+        "snapshotDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://www.saucedemo.com",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "testIdAttribute": "data-test",
+          "userAgent": "Mozilla/5.0 (Linux; Android 11; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Mobile Safari/537.36",
+          "viewport": {
+            "width": 393,
+            "height": 727
+          },
+          "screen": {
+            "width": 393,
+            "height": 851
+          },
+          "deviceScaleFactor": 2.75,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "standard_user-mobile"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/apt-faqih/labs/qa-portfolio/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "user": "problem_user"
+        },
+        "name": "problem_user",
+        "testDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+        "snapshotDir": "/Users/apt-faqih/labs/qa-portfolio/tests/ui",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://www.saucedemo.com",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "testIdAttribute": "data-test",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "problem_user"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/ui",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/ui/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "cart-checkout.spec.ts",
+      "file": "cart-checkout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Cart",
+          "file": "cart-checkout.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-UI-20 adding all 6 products updates the cart badge to 6",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1378,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:28.018Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 1067,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:32.648Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 8297,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.shopping_cart_badge')\nExpected: \u001b[32m\"6\"\u001b[39m\nReceived: \u001b[31m\"3\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.shopping_cart_badge') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.shopping_cart_badge')\u001b[22m\n\u001b[2m    18 × locator resolved to <span class=\"shopping_cart_badge\" data-test=\"shopping-cart-badge\">3</span>\u001b[22m\n\u001b[2m       - unexpected value \"3\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.shopping_cart_badge')\nExpected: \u001b[32m\"6\"\u001b[39m\nReceived: \u001b[31m\"3\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.shopping_cart_badge') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.shopping_cart_badge')\u001b[22m\n\u001b[2m    18 × locator resolved to <span class=\"shopping_cart_badge\" data-test=\"shopping-cart-badge\">3</span>\u001b[22m\n\u001b[2m       - unexpected value \"3\"\u001b[22m\n\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:18:31",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                          "column": 31,
+                          "line": 18
+                        },
+                        "snippet": " \u001b[90m 16 |\u001b[39m       \u001b[36mawait\u001b[39m items\u001b[33m.\u001b[39mnth(i)\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m     }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m     \u001b[36mawait\u001b[39m expect(badge(page))\u001b[33m.\u001b[39mtoHaveText(\u001b[33mString\u001b[39m(count))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m   test(\u001b[32m'TC-UI-21 removing a product from the cart clears it'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                            "column": 31,
+                            "line": 18
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.shopping_cart_badge')\nExpected: \u001b[32m\"6\"\u001b[39m\nReceived: \u001b[31m\"3\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.shopping_cart_badge') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.shopping_cart_badge')\u001b[22m\n\u001b[2m    18 × locator resolved to <span class=\"shopping_cart_badge\" data-test=\"shopping-cart-badge\">3</span>\u001b[22m\n\u001b[2m       - unexpected value \"3\"\u001b[22m\n\n\n \u001b[90m 16 |\u001b[39m       \u001b[36mawait\u001b[39m items\u001b[33m.\u001b[39mnth(i)\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m     }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m     \u001b[36mawait\u001b[39m expect(badge(page))\u001b[33m.\u001b[39mtoHaveText(\u001b[33mString\u001b[39m(count))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m   test(\u001b[32m'TC-UI-21 removing a product from the cart clears it'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:18:31\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:35.823Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Cart-TC-UI-2-ae3ca-updates-the-cart-badge-to-6-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Cart-TC-UI-2-ae3ca-updates-the-cart-badge-to-6-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Cart-TC-UI-2-ae3ca-updates-the-cart-badge-to-6-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Cart-TC-UI-2-ae3ca-updates-the-cart-badge-to-6-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                        "column": 31,
+                        "line": 18
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "8f8377f77c48803643b1-16b2cf55c443a766de3d",
+              "file": "cart-checkout.spec.ts",
+              "line": 11,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-21 removing a product from the cart clears it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1250,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:28.028Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 910,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:32.652Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 976,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:35.951Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8f8377f77c48803643b1-1a06dab8cd5fc53b34c7",
+              "file": "cart-checkout.spec.ts",
+              "line": 21,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-22 cart keeps its items after \"Continue Shopping\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 1292,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:28.031Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1026,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:32.664Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 871,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:35.998Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8f8377f77c48803643b1-8fe9ae11b61f318b0b37",
+              "file": "cart-checkout.spec.ts",
+              "line": 31,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Checkout",
+          "file": "cart-checkout.spec.ts",
+          "line": 40,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-UI-23 complete an order: totals are correct and the cart is emptied",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 1445,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:28.030Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 1075,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:33.082Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 8229,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/checkout-step-two\\.html/\u001b[39m\nReceived string:  \u001b[31m\"https://www.saucedemo.com/checkout-step-one.html\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 7000ms\u001b[22m\n\u001b[2m    18 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/checkout-step-one.html\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/checkout-step-two\\.html/\u001b[39m\nReceived string:  \u001b[31m\"https://www.saucedemo.com/checkout-step-one.html\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 7000ms\u001b[22m\n\u001b[2m    18 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/checkout-step-one.html\"\u001b[22m\n\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:54:24",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                          "column": 24,
+                          "line": 54
+                        },
+                        "snippet": " \u001b[90m 52 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#postal-code'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'17113'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 53 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#continue'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 54 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/checkout-step-two\\.html/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 55 |\u001b[39m\n \u001b[90m 56 |\u001b[39m     \u001b[90m// Item prices are the elements whose whole text is a price, e.g. \"$29.99\" (labels like \"Tax: $3.20\" are excluded).\u001b[39m\n \u001b[90m 57 |\u001b[39m     \u001b[36mconst\u001b[39m priceCells \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[35m/^\\$\\d+\\.\\d{2}$/\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                            "column": 24,
+                            "line": 54
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/checkout-step-two\\.html/\u001b[39m\nReceived string:  \u001b[31m\"https://www.saucedemo.com/checkout-step-one.html\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 7000ms\u001b[22m\n\u001b[2m    18 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/checkout-step-one.html\"\u001b[22m\n\n\n \u001b[90m 52 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#postal-code'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'17113'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 53 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#continue'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 54 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/checkout-step-two\\.html/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 55 |\u001b[39m\n \u001b[90m 56 |\u001b[39m     \u001b[90m// Item prices are the elements whose whole text is a price, e.g. \"$29.99\" (labels like \"Tax: $3.20\" are excluded).\u001b[39m\n \u001b[90m 57 |\u001b[39m     \u001b[36mconst\u001b[39m priceCells \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[35m/^\\$\\d+\\.\\d{2}$/\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:54:24\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:36.405Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--9d416-ect-and-the-cart-is-emptied-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--9d416-ect-and-the-cart-is-emptied-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--9d416-ect-and-the-cart-is-emptied-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--9d416-ect-and-the-cart-is-emptied-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                        "column": 24,
+                        "line": 54
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "8f8377f77c48803643b1-96b410f37073f78f5059",
+              "file": "cart-checkout.spec.ts",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-24 checkout requires first name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 1364,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:28.006Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 941,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:33.693Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 8287,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('error')\nExpected substring: \u001b[32m\"\u001b[7mFir\u001b[27mst Name is required\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mError: La\u001b[27mst Name is required\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('error') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('error')\u001b[22m\n\u001b[2m    18 × locator resolved to <h3 role=\"alert\" data-test=\"error\">…</h3>\u001b[22m\n\u001b[2m       - unexpected value \"Error: Last Name is required\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('error')\nExpected substring: \u001b[32m\"\u001b[7mFir\u001b[27mst Name is required\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mError: La\u001b[27mst Name is required\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('error') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('error')\u001b[22m\n\u001b[2m    18 × locator resolved to <h3 role=\"alert\" data-test=\"error\">…</h3>\u001b[22m\n\u001b[2m       - unexpected value \"Error: Last Name is required\"\u001b[22m\n\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:76:45",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                          "column": 45,
+                          "line": 76
+                        },
+                        "snippet": " \u001b[90m 74 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#postal-code'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'17113'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 75 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#continue'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'error'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'First Name is required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m\n \u001b[90m 79 |\u001b[39m   test(\u001b[32m'TC-UI-25 checkout requires last name'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                            "column": 45,
+                            "line": 76
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('error')\nExpected substring: \u001b[32m\"\u001b[7mFir\u001b[27mst Name is required\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mError: La\u001b[27mst Name is required\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('error') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('error')\u001b[22m\n\u001b[2m    18 × locator resolved to <h3 role=\"alert\" data-test=\"error\">…</h3>\u001b[22m\n\u001b[2m       - unexpected value \"Error: Last Name is required\"\u001b[22m\n\n\n \u001b[90m 74 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#postal-code'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'17113'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 75 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#continue'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'error'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'First Name is required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m\n \u001b[90m 79 |\u001b[39m   test(\u001b[32m'TC-UI-25 checkout requires last name'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:76:45\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:37.196Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC-UI-24-checkout-requires-first-name-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC-UI-24-checkout-requires-first-name-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC-UI-24-checkout-requires-first-name-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC-UI-24-checkout-requires-first-name-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                        "column": 45,
+                        "line": 76
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "8f8377f77c48803643b1-2855847deea4bd3d45aa",
+              "file": "cart-checkout.spec.ts",
+              "line": 72,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-25 checkout requires last name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 914,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:29.597Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 975,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:33.821Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 872,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:36.999Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8f8377f77c48803643b1-5ddd5a44c53ea5061da4",
+              "file": "cart-checkout.spec.ts",
+              "line": 79,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-26 checkout requires postal code",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 994,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:29.632Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 978,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:33.847Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8262,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('error')\nExpected substring: \u001b[32m\"\u001b[7mPostal Cod\u001b[27me is required\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mError: Last Nam\u001b[27me is required\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('error') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('error')\u001b[22m\n\u001b[2m    18 × locator resolved to <h3 role=\"alert\" data-test=\"error\">…</h3>\u001b[22m\n\u001b[2m       - unexpected value \"Error: Last Name is required\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('error')\nExpected substring: \u001b[32m\"\u001b[7mPostal Cod\u001b[27me is required\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mError: Last Nam\u001b[27me is required\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('error') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('error')\u001b[22m\n\u001b[2m    18 × locator resolved to <h3 role=\"alert\" data-test=\"error\">…</h3>\u001b[22m\n\u001b[2m       - unexpected value \"Error: Last Name is required\"\u001b[22m\n\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:90:45",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                          "column": 45,
+                          "line": 90
+                        },
+                        "snippet": " \u001b[90m 88 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#last-name'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Putri'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 89 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#continue'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 90 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'error'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'Postal Code is required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 91 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 92 |\u001b[39m\n \u001b[90m 93 |\u001b[39m   test(\u001b[32m'TC-UI-27 the last name field keeps what the user types'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                            "column": 45,
+                            "line": 90
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('error')\nExpected substring: \u001b[32m\"\u001b[7mPostal Cod\u001b[27me is required\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mError: Last Nam\u001b[27me is required\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('error') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('error')\u001b[22m\n\u001b[2m    18 × locator resolved to <h3 role=\"alert\" data-test=\"error\">…</h3>\u001b[22m\n\u001b[2m       - unexpected value \"Error: Last Name is required\"\u001b[22m\n\n\n \u001b[90m 88 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#last-name'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Putri'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 89 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#continue'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 90 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'error'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'Postal Code is required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 91 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 92 |\u001b[39m\n \u001b[90m 93 |\u001b[39m   test(\u001b[32m'TC-UI-27 the last name field keeps what the user types'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:90:45\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:37.072Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--fbce9-eckout-requires-postal-code-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--fbce9-eckout-requires-postal-code-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--fbce9-eckout-requires-postal-code-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--fbce9-eckout-requires-postal-code-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                        "column": 45,
+                        "line": 90
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "8f8377f77c48803643b1-eede61583123b86b04b1",
+              "file": "cart-checkout.spec.ts",
+              "line": 86,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-27 the last name field keeps what the user types",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 1018,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:29.707Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1091,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:34.373Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 7901,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#first-name')\nExpected: \u001b[32m\"Rina\"\u001b[39m\nReceived: \u001b[31m\"i\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" locator('#first-name') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('#first-name')\u001b[22m\n\u001b[2m    18 × locator resolved to <input value=\"i\" type=\"text\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"i\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#first-name')\nExpected: \u001b[32m\"Rina\"\u001b[39m\nReceived: \u001b[31m\"i\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" locator('#first-name') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('#first-name')\u001b[22m\n\u001b[2m    18 × locator resolved to <input value=\"i\" type=\"text\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"i\"\u001b[22m\n\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:96:47",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                          "column": 47,
+                          "line": 96
+                        },
+                        "snippet": " \u001b[90m 94 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#first-name'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Rina'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 95 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#last-name'\u001b[39m)\u001b[33m.\u001b[39mpressSequentially(\u001b[32m'Putri'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 96 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#first-name'\u001b[39m))\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'Rina'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 97 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#last-name'\u001b[39m))\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'Putri'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 98 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 99 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                            "column": 47,
+                            "line": 96
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#first-name')\nExpected: \u001b[32m\"Rina\"\u001b[39m\nReceived: \u001b[31m\"i\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" locator('#first-name') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('#first-name')\u001b[22m\n\u001b[2m    18 × locator resolved to <input value=\"i\" type=\"text\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"i\"\u001b[22m\n\n\n \u001b[90m 94 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#first-name'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Rina'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 95 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#last-name'\u001b[39m)\u001b[33m.\u001b[39mpressSequentially(\u001b[32m'Putri'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 96 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#first-name'\u001b[39m))\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'Rina'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 97 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#last-name'\u001b[39m))\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'Putri'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 98 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 99 |\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts:96:47\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:37.878Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--8b9ed-d-keeps-what-the-user-types-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--8b9ed-d-keeps-what-the-user-types-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--8b9ed-d-keeps-what-the-user-types-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/cart-checkout-Checkout-TC--8b9ed-d-keeps-what-the-user-types-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/cart-checkout.spec.ts",
+                        "column": 47,
+                        "line": 96
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "8f8377f77c48803643b1-a0053d2d0a81e25ce4f1",
+              "file": "cart-checkout.spec.ts",
+              "line": 93,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "inventory.spec.ts",
+      "file": "inventory.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Inventory",
+          "file": "inventory.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-UI-10 product list shows 6 products with name, price and image",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 872,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:29.719Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 994,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:34.245Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 755,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:44.449Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "491382254a121adeeb47-26780e6ddf6df9c14bf1",
+              "file": "inventory.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-11 every product shows its own image",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 869,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:29.786Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 906,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:34.643Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 846,
+                      "error": {
+                        "message": "Error: image sources: /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m6\u001b[39m\nReceived: \u001b[31m1\u001b[39m",
+                        "stack": "Error: image sources: /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m6\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:24:75",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                          "column": 75,
+                          "line": 24
+                        },
+                        "snippet": " \u001b[90m 22 |\u001b[39m       \u001b[33m.\u001b[39mevaluateAll((imgs) \u001b[33m=>\u001b[39m imgs\u001b[33m.\u001b[39mmap((img) \u001b[33m=>\u001b[39m (img \u001b[36mas\u001b[39m \u001b[33mHTMLImageElement\u001b[39m)\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'src'\u001b[39m)))\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m     expect(sources)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m6\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m     expect(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(sources)\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`image sources: ${sources.join(', ')}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m6\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m\n \u001b[90m 27 |\u001b[39m   test(\u001b[32m'TC-UI-12 sort by name Z to A'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                            "column": 75,
+                            "line": 24
+                          },
+                          "message": "Error: image sources: /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m6\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n \u001b[90m 22 |\u001b[39m       \u001b[33m.\u001b[39mevaluateAll((imgs) \u001b[33m=>\u001b[39m imgs\u001b[33m.\u001b[39mmap((img) \u001b[33m=>\u001b[39m (img \u001b[36mas\u001b[39m \u001b[33mHTMLImageElement\u001b[39m)\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'src'\u001b[39m)))\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m     expect(sources)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m6\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m     expect(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(sources)\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`image sources: ${sources.join(', ')}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m6\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m\n \u001b[90m 27 |\u001b[39m   test(\u001b[32m'TC-UI-12 sort by name Z to A'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:24:75\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:44.949Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI--9b8b2-product-shows-its-own-image-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI--9b8b2-product-shows-its-own-image-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI--9b8b2-product-shows-its-own-image-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI--9b8b2-product-shows-its-own-image-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                        "column": 75,
+                        "line": 24
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "491382254a121adeeb47-c885868a21cfa9c06e6e",
+              "file": "inventory.spec.ts",
+              "line": 19,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-12 sort by name Z to A",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 880,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:30.525Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 888,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:34.803Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 831,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 5\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[2m    \"Sauce Labs Backpack\",\u001b[22m\n\u001b[31m+   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[31m+   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 5\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[2m    \"Sauce Labs Backpack\",\u001b[22m\n\u001b[31m+   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[31m+   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:31:19",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                          "column": 19,
+                          "line": 31
+                        },
+                        "snippet": " \u001b[90m 29 |\u001b[39m     \u001b[36mconst\u001b[39m names \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_name'\u001b[39m)\u001b[33m.\u001b[39mallTextContents()\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m     \u001b[36mconst\u001b[39m expected \u001b[33m=\u001b[39m [\u001b[33m...\u001b[39mnames]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m b\u001b[33m.\u001b[39mlocaleCompare(a))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     expect(names)\u001b[33m.\u001b[39mtoEqual(expected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m\n \u001b[90m 34 |\u001b[39m   test(\u001b[32m'TC-UI-13 sort by price low to high'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                            "column": 19,
+                            "line": 31
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 5\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[2m    \"Sauce Labs Backpack\",\u001b[22m\n\u001b[31m+   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[31m+   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n \u001b[90m 29 |\u001b[39m     \u001b[36mconst\u001b[39m names \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_name'\u001b[39m)\u001b[33m.\u001b[39mallTextContents()\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m     \u001b[36mconst\u001b[39m expected \u001b[33m=\u001b[39m [\u001b[33m...\u001b[39mnames]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m b\u001b[33m.\u001b[39mlocaleCompare(a))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     expect(names)\u001b[33m.\u001b[39mtoEqual(expected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m\n \u001b[90m 34 |\u001b[39m   test(\u001b[32m'TC-UI-13 sort by price low to high'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:31:19\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:45.298Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-12-sort-by-name-Z-to-A-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-12-sort-by-name-Z-to-A-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-12-sort-by-name-Z-to-A-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-12-sort-by-name-Z-to-A-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                        "column": 19,
+                        "line": 31
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "491382254a121adeeb47-6ea0820c9ff82d180c62",
+              "file": "inventory.spec.ts",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-13 sort by price low to high",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 819,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:30.599Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 888,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:34.836Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 743,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   7.99,\u001b[39m\n\u001b[31m+   29.99,\u001b[39m\n\u001b[2m    9.99,\u001b[22m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[2m    15.99,\u001b[22m\n\u001b[32m-   29.99,\u001b[39m\n\u001b[2m    49.99,\u001b[22m\n\u001b[31m+   7.99,\u001b[39m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   7.99,\u001b[39m\n\u001b[31m+   29.99,\u001b[39m\n\u001b[2m    9.99,\u001b[22m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[2m    15.99,\u001b[22m\n\u001b[32m-   29.99,\u001b[39m\n\u001b[2m    49.99,\u001b[22m\n\u001b[31m+   7.99,\u001b[39m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:37:20",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                          "column": 20,
+                          "line": 37
+                        },
+                        "snippet": " \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.product_sort_container'\u001b[39m)\u001b[33m.\u001b[39mselectOption(\u001b[32m'lohi'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m     \u001b[36mconst\u001b[39m prices \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_price'\u001b[39m)\u001b[33m.\u001b[39mallTextContents())\u001b[33m.\u001b[39mmap(money)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m     expect(prices)\u001b[33m.\u001b[39mtoEqual([\u001b[33m...\u001b[39mprices]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m a \u001b[33m-\u001b[39m b))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m\n \u001b[90m 40 |\u001b[39m   test(\u001b[32m'TC-UI-14 sort by price high to low'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                            "column": 20,
+                            "line": 37
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   7.99,\u001b[39m\n\u001b[31m+   29.99,\u001b[39m\n\u001b[2m    9.99,\u001b[22m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[2m    15.99,\u001b[22m\n\u001b[32m-   29.99,\u001b[39m\n\u001b[2m    49.99,\u001b[22m\n\u001b[31m+   7.99,\u001b[39m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.product_sort_container'\u001b[39m)\u001b[33m.\u001b[39mselectOption(\u001b[32m'lohi'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m     \u001b[36mconst\u001b[39m prices \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_price'\u001b[39m)\u001b[33m.\u001b[39mallTextContents())\u001b[33m.\u001b[39mmap(money)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m     expect(prices)\u001b[33m.\u001b[39mtoEqual([\u001b[33m...\u001b[39mprices]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m a \u001b[33m-\u001b[39m b))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m\n \u001b[90m 40 |\u001b[39m   test(\u001b[32m'TC-UI-14 sort by price high to low'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:37:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:45.563Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-13-sort-by-price-low-to-high-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-13-sort-by-price-low-to-high-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-13-sort-by-price-low-to-high-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-13-sort-by-price-low-to-high-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                        "column": 20,
+                        "line": 37
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "491382254a121adeeb47-4d189eba33a8ad0ee863",
+              "file": "inventory.spec.ts",
+              "line": 34,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-14 sort by price high to low",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 891,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:30.639Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 955,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:35.246Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 18,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 812,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   49.99,\u001b[39m\n\u001b[2m    29.99,\u001b[22m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[2m    9.99,\u001b[22m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[31m+   49.99,\u001b[39m\n\u001b[2m    7.99,\u001b[22m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   49.99,\u001b[39m\n\u001b[2m    29.99,\u001b[22m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[2m    9.99,\u001b[22m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[31m+   49.99,\u001b[39m\n\u001b[2m    7.99,\u001b[22m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:43:20",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                          "column": 20,
+                          "line": 43
+                        },
+                        "snippet": " \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.product_sort_container'\u001b[39m)\u001b[33m.\u001b[39mselectOption(\u001b[32m'hilo'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mconst\u001b[39m prices \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_price'\u001b[39m)\u001b[33m.\u001b[39mallTextContents())\u001b[33m.\u001b[39mmap(money)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     expect(prices)\u001b[33m.\u001b[39mtoEqual([\u001b[33m...\u001b[39mprices]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m b \u001b[33m-\u001b[39m a))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m\n \u001b[90m 46 |\u001b[39m   test(\u001b[32m'TC-UI-15 opening a product shows the same product on the detail page'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                            "column": 20,
+                            "line": 43
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   49.99,\u001b[39m\n\u001b[2m    29.99,\u001b[22m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[2m    9.99,\u001b[22m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[31m+   49.99,\u001b[39m\n\u001b[2m    7.99,\u001b[22m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.product_sort_container'\u001b[39m)\u001b[33m.\u001b[39mselectOption(\u001b[32m'hilo'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mconst\u001b[39m prices \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_price'\u001b[39m)\u001b[33m.\u001b[39mallTextContents())\u001b[33m.\u001b[39mmap(money)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     expect(prices)\u001b[33m.\u001b[39mtoEqual([\u001b[33m...\u001b[39mprices]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m b \u001b[33m-\u001b[39m a))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m\n \u001b[90m 46 |\u001b[39m   test(\u001b[32m'TC-UI-15 opening a product shows the same product on the detail page'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:43:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:45.887Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-14-sort-by-price-high-to-low-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-14-sort-by-price-high-to-low-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-14-sort-by-price-high-to-low-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI-14-sort-by-price-high-to-low-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                        "column": 20,
+                        "line": 43
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "491382254a121adeeb47-20ae7a060870f410b7cd",
+              "file": "inventory.spec.ts",
+              "line": 40,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-15 opening a product shows the same product on the detail page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 1377,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:30.663Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user-mobile",
+                  "projectName": "standard_user-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 1395,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:35.555Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "problem_user",
+                  "projectName": "problem_user",
+                  "results": [
+                    {
+                      "workerIndex": 19,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 8026,
+                      "error": {
+                        "message": "Error: clicked \"Sauce Labs Backpack\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.inventory_details_name')\nExpected: \u001b[32m\"Sauce Labs \u001b[7mBackp\u001b[27mack\"\u001b[39m\nReceived: \u001b[31m\"Sauce Labs \u001b[7mFleece J\u001b[27mack\u001b[7met\u001b[27m\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - clicked \"Sauce Labs Backpack\" locator('.inventory_details_name') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.inventory_details_name')\u001b[22m\n\u001b[2m    17 × locator resolved to <div data-test=\"inventory-item-name\" class=\"inventory_details_name large_size\">Sauce Labs Fleece Jacket</div>\u001b[22m\n\u001b[2m       - unexpected value \"Sauce Labs Fleece Jacket\"\u001b[22m\n",
+                        "stack": "Error: clicked \"Sauce Labs Backpack\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.inventory_details_name')\nExpected: \u001b[32m\"Sauce Labs \u001b[7mBackp\u001b[27mack\"\u001b[39m\nReceived: \u001b[31m\"Sauce Labs \u001b[7mFleece J\u001b[27mack\u001b[7met\u001b[27m\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - clicked \"Sauce Labs Backpack\" locator('.inventory_details_name') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.inventory_details_name')\u001b[22m\n\u001b[2m    17 × locator resolved to <div data-test=\"inventory-item-name\" class=\"inventory_details_name large_size\">Sauce Labs Fleece Jacket</div>\u001b[22m\n\u001b[2m       - unexpected value \"Sauce Labs Fleece Jacket\"\u001b[22m\n\n    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:51:86",
+                        "location": {
+                          "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                          "column": 86,
+                          "line": 51
+                        },
+                        "snippet": " \u001b[90m 49 |\u001b[39m     \u001b[36mfor\u001b[39m (\u001b[36mlet\u001b[39m i \u001b[33m=\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m i \u001b[33m<\u001b[39m names\u001b[33m.\u001b[39mlength\u001b[33m;\u001b[39m i\u001b[33m++\u001b[39m) {\n \u001b[90m 50 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_name'\u001b[39m)\u001b[33m.\u001b[39mnth(i)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 51 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_details_name'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`clicked \"${names[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoHaveText(names[i])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 52 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#back-to-products'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 53 |\u001b[39m     }\n \u001b[90m 54 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                            "column": 86,
+                            "line": 51
+                          },
+                          "message": "Error: clicked \"Sauce Labs Backpack\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.inventory_details_name')\nExpected: \u001b[32m\"Sauce Labs \u001b[7mBackp\u001b[27mack\"\u001b[39m\nReceived: \u001b[31m\"Sauce Labs \u001b[7mFleece J\u001b[27mack\u001b[7met\u001b[27m\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - clicked \"Sauce Labs Backpack\" locator('.inventory_details_name') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.inventory_details_name')\u001b[22m\n\u001b[2m    17 × locator resolved to <div data-test=\"inventory-item-name\" class=\"inventory_details_name large_size\">Sauce Labs Fleece Jacket</div>\u001b[22m\n\u001b[2m       - unexpected value \"Sauce Labs Fleece Jacket\"\u001b[22m\n\n\n \u001b[90m 49 |\u001b[39m     \u001b[36mfor\u001b[39m (\u001b[36mlet\u001b[39m i \u001b[33m=\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m i \u001b[33m<\u001b[39m names\u001b[33m.\u001b[39mlength\u001b[33m;\u001b[39m i\u001b[33m++\u001b[39m) {\n \u001b[90m 50 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_name'\u001b[39m)\u001b[33m.\u001b[39mnth(i)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 51 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_details_name'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`clicked \"${names[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoHaveText(names[i])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 52 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#back-to-products'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 53 |\u001b[39m     }\n \u001b[90m 54 |\u001b[39m   })\u001b[33m;\u001b[39m\n\u001b[2m    at /Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts:51:86\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:46.079Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI--dd6f0--product-on-the-detail-page-problem-user/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI--dd6f0--product-on-the-detail-page-problem-user/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI--dd6f0--product-on-the-detail-page-problem-user/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/apt-faqih/labs/qa-portfolio/test-results/inventory-Inventory-TC-UI--dd6f0--product-on-the-detail-page-problem-user/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/apt-faqih/labs/qa-portfolio/tests/ui/inventory.spec.ts",
+                        "column": 86,
+                        "line": 51
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "491382254a121adeeb47-56fa0abf97d99aa0dea2",
+              "file": "inventory.spec.ts",
+              "line": 46,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login",
+          "file": "login.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-UI-01 valid credentials open the Products page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 853,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:30.733Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-e992195c607fdd962df5",
+              "file": "login.spec.ts",
+              "line": 8,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-02 locked-out user sees a lockout message",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 966,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:31.418Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-cbf8e702cd94f012921e",
+              "file": "login.spec.ts",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-03 wrong password is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1009,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:31.431Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-7501af7bc6387e5e7b81",
+              "file": "login.spec.ts",
+              "line": 20,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-04 empty username shows a required-field error",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 874,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:31.536Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-41f2163519aef76e14c0",
+              "file": "login.spec.ts",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-05 empty password shows a required-field error",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 818,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:31.591Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-aa8bdb548ff0a84d2887",
+              "file": "login.spec.ts",
+              "line": 30,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-06 inventory page cannot be opened without logging in",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 823,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:32.048Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-e49b535ff2c67faefd3d",
+              "file": "login.spec.ts",
+              "line": 35,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-07 logout returns to the login page and ends the session",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "standard_user",
+                  "projectName": "standard_user",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1713,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T08:02:32.389Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-f4dd6581cdc0057abddb",
+              "file": "login.spec.ts",
+              "line": 41,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T08:02:27.771Z",
+    "duration": 26484.544,
+    "expected": 39,
+    "skipped": 0,
+    "unexpected": 10,
+    "flaky": 0
+  }
+}
