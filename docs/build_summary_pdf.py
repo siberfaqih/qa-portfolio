@@ -1,5 +1,6 @@
 """Builds docs/QA_Portfolio_Summary.pdf and docs/QA_Portfolio_cover.png from the repo's real results."""
 import csv
+import os
 from pathlib import Path
 from reportlab.lib.pagesizes import A4
 from reportlab.lib import colors
@@ -14,17 +15,17 @@ from PIL import Image as PILImage, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 EV = ROOT / "bugs" / "evidence"
-OUT = ROOT / "docs" / "QA_Portfolio_Summary.pdf"
-COVER = ROOT / "docs" / "QA_Portfolio_cover.png"
+OUT = Path(os.environ.get("PDF_OUT", ROOT / "docs" / "QA_Portfolio_Summary.pdf"))
+COVER = Path(os.environ.get("COVER_OUT", ROOT / "docs" / "QA_Portfolio_cover.png"))
 
-F = "/usr/share/fonts/truetype/dejavu/"
+F = os.environ.get("DEJAVU_DIR", "/usr/share/fonts/truetype/dejavu/").rstrip("/") + "/"
 pdfmetrics.registerFont(TTFont("DV", F + "DejaVuSans.ttf"))
 pdfmetrics.registerFont(TTFont("DVB", F + "DejaVuSans-Bold.ttf"))
 pdfmetrics.registerFont(TTFont("DVM", F + "DejaVuSansMono.ttf"))
 addMapping("DV", 0, 0, "DV"); addMapping("DV", 1, 0, "DVB"); addMapping("DV", 0, 1, "DV"); addMapping("DV", 1, 1, "DVB")
 
 INK, MUTED, LINE = colors.HexColor("#1F2937"), colors.HexColor("#6B7280"), colors.HexColor("#E5E7EB")
-GREEN, RED = "#15803D", "#B91C1C"
+GREEN, RED, AMBER = "#15803D", "#B91C1C", "#A16207"
 SEV = {"Critical": "#B91C1C", "High": "#C2410C", "Medium": "#A16207", "Low": "#4B5563"}
 
 H1 = ParagraphStyle("h1", fontName="DVB", fontSize=20, leading=25, textColor=INK, spaceAfter=3)
@@ -78,6 +79,7 @@ def stat_boxes(items):
 
 cases = list(csv.DictReader(open(ROOT / "docs" / "test-cases.csv")))
 n_cases = len(cases)
+n_bugs = len(list((ROOT / "bugs").glob("BUG-*.md")))
 
 story = [
     Paragraph("QA Portfolio: Web E2E + API Testing", H1),
@@ -85,12 +87,12 @@ story = [
     kv([
         ("Web app", "Sauce Demo (saucedemo.com): login, product list, sorting, product detail, cart, checkout"),
         ("API", "Restful-Booker (restful-booker.herokuapp.com): auth, booking CRUD, input validation"),
-        ("Tools", "Playwright (TypeScript), Postman + Newman (htmlextra report), Chromium desktop + Pixel 5 emulation"),
+        ("Tools", "Playwright (TypeScript), Postman + Newman (htmlextra report), Chromium desktop + Pixel 5 emulation; Firefox and WebKit for the 3 manual cases"),
         ("Deliverables", "Test plan, test cases, automated suites, HTML reports, bug reports with evidence"),
         ("Tester", "Muhammad Faqih"),
     ]),
     Spacer(1, 10),
-    stat_boxes([(n_cases, "test cases designed"), ("49", "automated UI tests"), ("39", "API assertions"), ("12", "bugs reported")]),
+    stat_boxes([(n_cases, "test cases designed"), ("49", "automated UI tests"), ("39", "API assertions"), (n_bugs, "bugs reported")]),
     Spacer(1, 6),
     Paragraph("Results", H2),
     grid([[Paragraph(h, CB) for h in ("Suite", "Passed", "Failed", "What it means")],
@@ -99,7 +101,9 @@ story = [
           [Paragraph("UI defect run (problem_user)", C), Paragraph("4", C), Paragraph(f'<font color="{RED}"><b>10</b></font>', C),
            Paragraph("Every failure reviewed and traced to 5 bugs", C)],
           [Paragraph("API (Newman)", C), Paragraph("27", C), Paragraph(f'<font color="{RED}"><b>12</b></font>', C),
-           Paragraph("All CRUD and access checks pass; failures are validation and status-code bugs (7 bugs)", C)]],
+           Paragraph("All CRUD and access checks pass; failures are validation and status-code bugs (7 bugs)", C)],
+          [Paragraph("Manual cases TC-UI-31 to 33 (standard_user; Chromium, Firefox, WebKit)", C), Paragraph("1", C), Paragraph(f'<font color="{RED}"><b>2</b></font>', C),
+           Paragraph("Same results in all 3 browsers; keyboard-only use and Reset App State fail (3 bugs)", C)]],
          [70 * mm, 18 * mm, 18 * mm, 68 * mm]),
     Spacer(1, 8),
     Paragraph(
@@ -194,19 +198,19 @@ story.append(Paragraph("Release recommendation", H2))
 story.append(grid([[Paragraph(h, CB) for h in ("System", "Verdict", "Reason")],
     [Paragraph("Sauce Demo (problem_user build)", C), Paragraph(f'<font color="{RED}"><b>Not ready</b></font>', C),
      Paragraph("BUG-UI-01 (Critical) blocks every order; BUG-UI-04 and BUG-UI-05 make customers buy the wrong items or nothing", C)],
-    [Paragraph("Sauce Demo (standard_user build)", C), Paragraph(f'<font color="{GREEN}"><b>Ready</b></font>', C),
-     Paragraph("Regression suite 35/35 on desktop and mobile", C)],
+    [Paragraph("Sauce Demo (standard_user build)", C), Paragraph(f'<font color="{AMBER}"><b>Conditional</b></font>', C),
+     Paragraph("Ready once BUG-UI-07 (High) is fixed: keyboard users cannot open the cart. Regression 35/35, same in Chromium, Firefox, WebKit. BUG-UI-06 and 08 can wait", C)],
     [Paragraph("Restful-Booker API", C), Paragraph(f'<font color="{RED}"><b>Not ready</b></font>', C),
      Paragraph("Core CRUD works, but invalid input causes a 500 or is stored as bad data (BUG-API-01 to 05)", C)]],
-    [52 * mm, 24 * mm, 98 * mm]))
+    [48 * mm, 28 * mm, 98 * mm]))
 story.append(Paragraph("Limitations of this round", H2))
-for t in ["Automated runs used Chromium only (desktop and Pixel 5 emulation). Firefox, Safari and a real phone were not tested.",
-          "3 manual test cases (cross-browser, keyboard-only use, Reset App State) were designed but not executed.",
-          "Bugs could not be retested after a fix, because these public practice apps are not changed by testers.",
+for t in ["Automated suites: Chromium only (desktop, Pixel 5 emulation). Manual cases: Playwright's Chromium, Firefox and WebKit. Real Safari, Chrome and phones not tested.",
+          "The 3 manual cases were run with scripted browser input (Playwright), not by hand; no screen reader was used.",
+          "Bugs could not be retested after a fix: these public practice apps do not change.",
           "Out of scope: performance/load, full accessibility audit, payment processing."]:
     story.append(Paragraph("• " + t, ParagraphStyle("li", parent=P, fontSize=9.5, leading=12.5, spaceAfter=2)))
 story.append(Spacer(1, 4))
-story.append(Paragraph("All 12 bug reports, the HTML test reports, the test plan and the full test case sheet are in the "
+story.append(Paragraph(f"All {n_bugs} bug reports, the HTML test reports, the test plan and the full test case sheet are in the "
                        "qa-portfolio repository.", SM))
 
 doc = SimpleDocTemplate(str(OUT), pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=18 * mm,
@@ -221,7 +225,7 @@ d.rectangle([0, 0, W, 12], fill="#15803D")
 d.text((60, 56), "QA Portfolio", font=fb(54), fill="#111827")
 d.text((60, 128), "Web E2E (Playwright) + API testing (Postman/Newman)", font=fr(26), fill="#4B5563")
 x = 60
-for n, l, col in [(str(n_cases), "test cases", "#111827"), ("35/35", "regression pass", "#15803D"), ("39", "API assertions", "#111827"), ("12", "bugs reported", "#B91C1C")]:
+for n, l, col in [(str(n_cases), "test cases", "#111827"), ("35/35", "regression pass", "#15803D"), ("39", "API assertions", "#111827"), (str(n_bugs), "bugs reported", "#B91C1C")]:
     d.rounded_rectangle([x, 196, x + 200, 316], 14, fill="white", outline="#E5E7EB", width=2)
     d.text((x + 20, 210), n, font=fb(44), fill=col); d.text((x + 20, 272), l, font=fr(21), fill="#4B5563"); x += 220
 y = 366

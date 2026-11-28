@@ -3,6 +3,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 WEB_ENV = "Chromium (Playwright, Desktop Chrome profile), https://www.saucedemo.com, user `problem_user`"
+MANUAL_ENV = "Playwright-driven Chromium, Firefox (Playwright build firefox-1572) and WebKit (Playwright webkit-2388, not Safari), macOS, https://www.saucedemo.com, user `standard_user`"
 API_ENV = "Newman (Postman runtime 7.39), https://restful-booker.herokuapp.com"
 BOOKING = '''{
   "firstname": "QA<run-tag>", "lastname": "Tester", "totalprice": 150, "depositpaid": true,
@@ -57,6 +58,33 @@ bugs = [
          actual="The detail page for \"Sauce Labs Fleece Jacket\" opens instead. A shopper who adds to cart from this page buys the wrong item.",
          evidence=["`evidence/BUG-UI-05_TC-UI-15_wrong-product.png`", "`evidence/BUG-UI-05_TC-UI-15_wrong-product.webm`"],
          notes="The first run reported this test as passed because it read the product list before it had loaded; the test was fixed to wait for all 6 products, and the defect then showed."),
+    dict(id="BUG-UI-06", title="Reset App State empties the cart but leaves the product buttons on \"Remove\"",
+         sev="Low", pri="P3", area="Menu: Reset App State", env=MANUAL_ENV,
+         tc="TC-UI-33", by="Manual case run with scripted browsers",
+         pre="Logged in as standard_user; Sauce Labs Backpack and Sauce Labs Bike Light added to the cart.",
+         steps=["Open the menu.", "Click \"Reset App State\".", "Look at the cart badge and the buttons on the Products page (wait a few seconds)."],
+         expected="The cart badge disappears and every button reads \"Add to cart\".",
+         actual="The badge disappears, but the Backpack and Bike Light buttons still read \"Remove\" (checked again after 2.5 s: unchanged). Reloading the page shows the correct \"Add to cart\" buttons.",
+         evidence=["`evidence/BUG-UI-06_TC-UI-33_reset-app-state_chromium.png`", "`evidence/BUG-UI-06_TC-UI-33_reset-app-state_firefox.png`", "`evidence/BUG-UI-06_TC-UI-33_reset-app-state_webkit.png`"],
+         notes="Same result in all three engines. The button labels are stale until the page is reloaded. I did not test what clicking a stale \"Remove\" button does."),
+    dict(id="BUG-UI-07", title="Cart link cannot be reached with the keyboard, so keyboard users cannot open the cart",
+         sev="High", pri="P2", area="Header: cart link (Products page)", env=MANUAL_ENV,
+         tc="TC-UI-32", by="Manual case run with scripted browsers",
+         pre="Logged in as standard_user, on Products.",
+         steps=["Press Tab repeatedly from the top of the page and note each focused control (Shift+Tab also tried from the first \"Add to cart\" button).", "Look for the cart link."],
+         expected="The cart link receives focus and Enter opens the cart.",
+         actual="The focus order is: menu button, sort dropdown, product links and buttons, then the three social links. The cart link is never focused. In the page source it is `<a class=\"shopping_cart_link\" role=\"button\">` with no `href`, so it is not part of the Tab order. A keyboard-only user can add items but cannot open the cart. Login, adding to cart and the whole checkout (from the cart page on) worked with the keyboard when the cart page was opened by URL.",
+         evidence=["`evidence/BUG-UI-07_TC-UI-32_tab-order_chromium.txt`", "`evidence/BUG-UI-07_TC-UI-32_tab-order_firefox.txt`", "`evidence/BUG-UI-07_TC-UI-32_tab-order_webkit.txt`"],
+         notes="Same in all three engines. Relates to WCAG 2.1.1 Keyboard (Level A). WebKit was driven with Option+Tab because Safari skips buttons and links on a plain Tab by default."),
+    dict(id="BUG-UI-08", title="Focused controls have no visible focus indicator",
+         sev="Medium", pri="P3", area="Whole site: focus styling", env=MANUAL_ENV,
+         tc="TC-UI-32", by="Manual case run with scripted browsers",
+         pre="Sauce Demo, logged out.",
+         steps=["Press Tab to move through the login form, the Products page, the cart and the checkout steps.", "Look at the focused control each time."],
+         expected="Each focused control is clearly marked (outline, border or colour change).",
+         actual="For every control checked (username, password, Login, Add to cart, Checkout, the three checkout fields, Continue, Finish) the focused control looked the same as the unfocused one: `outline` is `none` and no border, shadow or colour changes. A keyboard user cannot see where they are.",
+         evidence=["`evidence/BUG-UI-08_TC-UI-32_focus-login-button_chromium.png`", "`evidence/BUG-UI-08_TC-UI-32_focus-checkout_chromium.png`", "`evidence/BUG-UI-08_TC-UI-32_focus-checkout_firefox.png`", "`evidence/BUG-UI-08_TC-UI-32_focus-checkout_webkit.png`"],
+         notes="Relates to WCAG 2.4.7 Focus Visible (Level AA). The check compared the focused element's computed style with an unfocused copy, then confirmed by eye on screenshots. It covers only the controls listed."),
     dict(id="BUG-API-01", title="Creating a booking without `firstname` returns 500 Internal Server Error",
          sev="High", pri="P1", area="POST /booking", env=API_ENV, tc="API-12", by="Newman",
          pre="None.",

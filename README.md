@@ -16,9 +16,10 @@ docs/
   test-plan.md            scope, approach, environments, severity rules
   test-cases.csv          42 test cases (UI + API) with expected result and status
   bug-report-template.md
+  manual-run-2026-11-28/  run of manual cases TC-UI-31 to 33 (script, results, screenshots)
 tests/ui/                 Playwright specs (login, inventory, cart & checkout)
 api/                      Postman collection + environment (17 requests, 39 assertions)
-bugs/                     12 bug reports from real test-run failures + evidence/
+bugs/                     15 bug reports from real test-run failures + evidence/
 reports/                  HTML reports from the latest run (UI + API)
 ```
 
@@ -51,6 +52,10 @@ npm run report:ui       # open the Playwright HTML report
 # or one project at a time:
 npm run test:ui         # regression (standard_user, desktop + mobile)
 npm run test:defects    # defect run (problem_user)
+
+# manual cases TC-UI-31 to 33 in Chromium, Firefox and WebKit:
+npx playwright install firefox webkit
+node docs/manual-run-2026-11-28/run.mjs <output-dir>
 ```
 
 ## Results (latest run)
@@ -62,19 +67,22 @@ Run date: 28 Nov 2026, Chromium on macOS.
 | API (Newman), 39 assertions | 27 | 12 | `reports/api/index.html` |
 | UI regression (standard_user, desktop + Pixel 5) | 35 | 0 | `reports/ui/index.html` |
 | UI defect run (problem_user) | 4 | 10 | `reports/ui/index.html` |
+| Manual cases TC-UI-31 to 33 (standard_user; Chromium, Firefox, WebKit) | 1 | 2 | [`docs/manual-run-2026-11-28/`](docs/manual-run-2026-11-28/README.md) |
 
 UI: the regression suite passes in full. Every problem_user failure was reviewed and traced to one of 5 UI bugs.
+
+Manual cases: the main flows behave the same in Chromium, Firefox and WebKit. Keyboard-only use fails (the cart link cannot be reached and focus is not visible), and Reset App State leaves stale "Remove" buttons. These 3 bugs are in `standard_user`. The cases were run with scripted browser input, not by hand, and WebKit stands in for Safari.
 
 API: every CRUD and access-control check passed (create, read, filter, update, patch, delete, update without token → 403). All 12 failures are in input validation and status codes.
 
 ### Bugs found
-12 bugs, full reports in [`bugs/`](bugs/README.md):
+15 bugs, full reports in [`bugs/`](bugs/README.md):
 
 | Severity | Count | Examples |
 |---|---|---|
 | Critical | 1 | Typing in Last Name overwrites First Name, so checkout can never be completed |
-| High | 4 | Half of "Add to cart" buttons do nothing; wrong product detail opens; missing field returns 500; checkout-before-checkin booking accepted |
-| Medium | 5 | Sorting has no effect; broken product images; invalid dates stored as "0NaN-aN-aN" |
-| Low | 2 | Wrong password returns 200; DELETE returns 201 |
+| High | 5 | Half of "Add to cart" buttons do nothing; wrong product detail opens; cart link not reachable by keyboard; missing field returns 500; checkout-before-checkin booking accepted |
+| Medium | 6 | Sorting has no effect; broken product images; no visible focus indicator; invalid dates stored as "0NaN-aN-aN" |
+| Low | 3 | Reset App State leaves "Remove" buttons; wrong password returns 200; DELETE returns 201 |
 
 Note: Sauce Demo's `problem_user` and Restful-Booker contain deliberate defects for testers to find. The value shown here is the test design and the reporting, not the discovery itself.

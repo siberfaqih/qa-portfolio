@@ -1,0 +1,527 @@
+[
+  {
+    "b": "chromium",
+    "tc": "TC-UI-31",
+    "step": "TC-01 login opens Products",
+    "ok": true,
+    "detail": "https://www.saucedemo.com/inventory.html"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-31",
+    "step": "TC-10 6 products with name/price/image",
+    "ok": true,
+    "detail": "items=6 imgsLoaded=6"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-31",
+    "step": "layout: no horizontal overflow",
+    "ok": true,
+    "detail": "scrollWidth=1280 viewport=1280"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-31",
+    "step": "TC-20 badge=6 and 6 Remove buttons",
+    "ok": true,
+    "detail": "badge=6 remove=6"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-31",
+    "step": "TC-23 totals correct",
+    "ok": true,
+    "detail": "cartItems=2 items=39.98 sub=39.98 tax=3.2 total=43.18"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-31",
+    "step": "order completes",
+    "ok": true,
+    "detail": "Thank you for your order!"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach username field by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach password field by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach Login button by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "login via keyboard",
+    "ok": true,
+    "detail": "https://www.saucedemo.com/inventory.html"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach Add to cart (Backpack) by Tab",
+    "ok": true,
+    "detail": "presses=5 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "add to cart via Enter",
+    "ok": true,
+    "detail": "badge=1"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach cart link (Shift+Tab) by Tab",
+    "ok": false,
+    "detail": "not reachable within 40 Tab presses"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach Checkout button by Tab",
+    "ok": true,
+    "detail": "presses=5 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach first name by Tab",
+    "ok": true,
+    "detail": "presses=2 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach last name by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach postal code by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach Continue by Tab",
+    "ok": true,
+    "detail": "presses=2 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "reach Finish by Tab",
+    "ok": true,
+    "detail": "presses=4 visibleIndicator=false"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "order completed with keyboard only",
+    "ok": true,
+    "detail": "Thank you for your order!"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-33",
+    "step": "precondition: 2 items in cart",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-33",
+    "step": "badge removed (no reload)",
+    "ok": true,
+    "detail": "badges=0"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-33",
+    "step": "buttons back to Add to cart (no reload)",
+    "ok": false,
+    "detail": "removeButtons=2"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-33",
+    "step": "state after reload",
+    "ok": true,
+    "detail": "removeButtons=0 badges=0"
+  },
+  {
+    "b": "chromium",
+    "tc": "TC-UI-32",
+    "step": "cart link is in Tab order of Products page",
+    "ok": false,
+    "detail": "button[react-burger-menu-btn] > select[product-sort-container] > a[item-4-img-link] > a[item-4-title-link] > button[add-to-cart-sauce-labs-backpack] > a[item-0-img-link] > a[item-0-title-link] > button[add-to-cart-sauce-labs-bike-light] > a[item-1-img-link] > a[item-1-title-link] > button[add-to-cart-sauce-labs-bolt-t-shirt] > a[item-5-img-link] > a[item-5-title-link] > button[add-to-cart-sauce-labs-fleece-jacket] > a[item-2-img-link] > a[item-2-title-link] > button[add-to-cart-sauce-labs-onesie] > a[item-3-img-link] > a[item-3-title-link] > button[add-to-cart-test.allthethings()-t-shirt-(red)] > a[social-x] > a[social-facebook] > a[social-linkedin] > BODY"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-31",
+    "step": "TC-01 login opens Products",
+    "ok": true,
+    "detail": "https://www.saucedemo.com/inventory.html"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-31",
+    "step": "TC-10 6 products with name/price/image",
+    "ok": true,
+    "detail": "items=6 imgsLoaded=6"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-31",
+    "step": "layout: no horizontal overflow",
+    "ok": true,
+    "detail": "scrollWidth=1280 viewport=1280"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-31",
+    "step": "TC-20 badge=6 and 6 Remove buttons",
+    "ok": true,
+    "detail": "badge=6 remove=6"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-31",
+    "step": "TC-23 totals correct",
+    "ok": true,
+    "detail": "cartItems=2 items=39.98 sub=39.98 tax=3.2 total=43.18"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-31",
+    "step": "order completes",
+    "ok": true,
+    "detail": "Thank you for your order!"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach username field by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach password field by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach Login button by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "login via keyboard",
+    "ok": true,
+    "detail": "https://www.saucedemo.com/inventory.html"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach Add to cart (Backpack) by Tab",
+    "ok": true,
+    "detail": "presses=5 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "add to cart via Enter",
+    "ok": true,
+    "detail": "badge=1"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach cart link (Shift+Tab) by Tab",
+    "ok": false,
+    "detail": "not reachable within 40 Tab presses"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach Checkout button by Tab",
+    "ok": true,
+    "detail": "presses=5 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach first name by Tab",
+    "ok": true,
+    "detail": "presses=2 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach last name by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach postal code by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach Continue by Tab",
+    "ok": true,
+    "detail": "presses=2 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "reach Finish by Tab",
+    "ok": true,
+    "detail": "presses=4 visibleIndicator=false"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "order completed with keyboard only",
+    "ok": true,
+    "detail": "Thank you for your order!"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-33",
+    "step": "precondition: 2 items in cart",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-33",
+    "step": "badge removed (no reload)",
+    "ok": true,
+    "detail": "badges=0"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-33",
+    "step": "buttons back to Add to cart (no reload)",
+    "ok": false,
+    "detail": "removeButtons=2"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-33",
+    "step": "state after reload",
+    "ok": true,
+    "detail": "removeButtons=0 badges=0"
+  },
+  {
+    "b": "firefox",
+    "tc": "TC-UI-32",
+    "step": "cart link is in Tab order of Products page",
+    "ok": false,
+    "detail": "button[react-burger-menu-btn] > select[product-sort-container] > a[item-4-img-link] > a[item-4-title-link] > button[add-to-cart-sauce-labs-backpack] > a[item-0-img-link] > a[item-0-title-link] > button[add-to-cart-sauce-labs-bike-light] > a[item-1-img-link] > a[item-1-title-link] > button[add-to-cart-sauce-labs-bolt-t-shirt] > a[item-5-img-link] > a[item-5-title-link] > button[add-to-cart-sauce-labs-fleece-jacket] > a[item-2-img-link] > a[item-2-title-link] > button[add-to-cart-sauce-labs-onesie] > a[item-3-img-link] > a[item-3-title-link] > button[add-to-cart-test.allthethings()-t-shirt-(red)] > a[social-x] > a[social-facebook] > a[social-linkedin] > BODY"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-31",
+    "step": "TC-01 login opens Products",
+    "ok": true,
+    "detail": "https://www.saucedemo.com/inventory.html"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-31",
+    "step": "TC-10 6 products with name/price/image",
+    "ok": true,
+    "detail": "items=6 imgsLoaded=6"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-31",
+    "step": "layout: no horizontal overflow",
+    "ok": true,
+    "detail": "scrollWidth=1280 viewport=1280"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-31",
+    "step": "TC-20 badge=6 and 6 Remove buttons",
+    "ok": true,
+    "detail": "badge=6 remove=6"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-31",
+    "step": "TC-23 totals correct",
+    "ok": true,
+    "detail": "cartItems=2 items=39.98 sub=39.98 tax=3.2 total=43.18"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-31",
+    "step": "order completes",
+    "ok": true,
+    "detail": "Thank you for your order!"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach username field by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach password field by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach Login button by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "login via keyboard",
+    "ok": true,
+    "detail": "https://www.saucedemo.com/inventory.html"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach Add to cart (Backpack) by Tab",
+    "ok": true,
+    "detail": "presses=5 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "add to cart via Enter",
+    "ok": true,
+    "detail": "badge=1"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach cart link (Shift+Tab) by Tab",
+    "ok": false,
+    "detail": "not reachable within 40 Tab presses"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach Checkout button by Tab",
+    "ok": true,
+    "detail": "presses=5 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach first name by Tab",
+    "ok": true,
+    "detail": "presses=2 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach last name by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach postal code by Tab",
+    "ok": true,
+    "detail": "presses=1 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach Continue by Tab",
+    "ok": true,
+    "detail": "presses=2 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "reach Finish by Tab",
+    "ok": true,
+    "detail": "presses=4 visibleIndicator=false"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "order completed with keyboard only",
+    "ok": true,
+    "detail": "Thank you for your order!"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-33",
+    "step": "precondition: 2 items in cart",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-33",
+    "step": "badge removed (no reload)",
+    "ok": true,
+    "detail": "badges=0"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-33",
+    "step": "buttons back to Add to cart (no reload)",
+    "ok": false,
+    "detail": "removeButtons=2"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-33",
+    "step": "state after reload",
+    "ok": true,
+    "detail": "removeButtons=0 badges=0"
+  },
+  {
+    "b": "webkit",
+    "tc": "TC-UI-32",
+    "step": "cart link is in Tab order of Products page",
+    "ok": false,
+    "detail": "button[react-burger-menu-btn] > select[product-sort-container] > a[item-4-img-link] > a[item-4-title-link] > button[add-to-cart-sauce-labs-backpack] > a[item-0-img-link] > a[item-0-title-link] > button[add-to-cart-sauce-labs-bike-light] > a[item-1-img-link] > a[item-1-title-link] > button[add-to-cart-sauce-labs-bolt-t-shirt] > a[item-5-img-link] > a[item-5-title-link] > button[add-to-cart-sauce-labs-fleece-jacket] > a[item-2-img-link] > a[item-2-title-link] > button[add-to-cart-sauce-labs-onesie] > a[item-3-img-link] > a[item-3-title-link] > button[add-to-cart-test.allthethings()-t-shirt-(red)] > a[social-x] > a[social-facebook] > a[social-linkedin] > BODY"
+  }
+]

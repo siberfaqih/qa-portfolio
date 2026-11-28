@@ -1,0 +1,27 @@
+Tab order on Products page (chromium):
+1. button[react-burger-menu-btn]
+2. select[product-sort-container]
+3. a[item-4-img-link]
+4. a[item-4-title-link]
+5. button[add-to-cart-sauce-labs-backpack]
+6. a[item-0-img-link]
+7. a[item-0-title-link]
+8. button[add-to-cart-sauce-labs-bike-light]
+9. a[item-1-img-link]
+10. a[item-1-title-link]
+11. button[add-to-cart-sauce-labs-bolt-t-shirt]
+12. a[item-5-img-link]
+13. a[item-5-title-link]
+14. button[add-to-cart-sauce-labs-fleece-jacket]
+15. a[item-2-img-link]
+16. a[item-2-title-link]
+17. button[add-to-cart-sauce-labs-onesie]
+18. a[item-3-img-link]
+19. a[item-3-title-link]
+20. button[add-to-cart-test.allthethings()-t-shirt-(red)]
+21. a[social-x]
+22. a[social-facebook]
+23. a[social-linkedin]
+24. BODY
+
+Cart link in tab order: false
